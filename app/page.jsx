@@ -8,6 +8,8 @@ import TestimonialCard from "../components/TestimonialCard";
 import VideoHero from "../components/VideoHero";
 import { home } from "../content/home";
 import { site } from "../content/global";
+import JsonLd from "../components/JsonLd";
+import { jsonLdGraph, personNode, websiteNode } from "../lib/structuredData";
 
 export const metadata = {
   alternates: { canonical: "/" },
@@ -31,6 +33,7 @@ export default function Page() {
 
   return (
     <main id="content">
+      <JsonLd data={jsonLdGraph(personNode, websiteNode)} />
       <VideoHero />
       <IndictmentSection />
       <BioSection />

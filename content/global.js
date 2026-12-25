@@ -36,11 +36,11 @@ export const site = {
   },
 
   metadata: {
-    title: "Amas Tenumah",
+    title: "Amas Tenumah | Customer Service Keynote Speaker & Author",
     description:
       "Customer service isn't broken. It's working exactly as designed. Amas Tenumah is the keynote speaker and author who explains why.",
     openGraph: {
-      title: "Amas Tenumah",
+      title: "Amas Tenumah | Customer Service Keynote Speaker & Author",
       description: "Customer service isn't broken. It's working exactly as designed.",
       images: ["/og-image.jpg"],
       url: "https://www.amastenumah.com",
@@ -64,6 +64,7 @@ export const site = {
       width: 160,
       height: 56,
     },
+    bio: "Amas Tenumah is a keynote speaker, customer experience expert, author of HOLD, and host of The Contact Center Show podcast.",
     copyright: "© Amas Tenumah",
     followHeading: "Follow",
     pagesHeading: "Pages",

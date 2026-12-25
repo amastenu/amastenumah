@@ -5,6 +5,8 @@ import StageGallery from "../../components/StageGallery";
 import VideoCard from "../../components/VideoCard";
 import { site } from "../../content/global";
 import { work } from "../../content/work";
+import JsonLd from "../../components/JsonLd";
+import { jsonLdGraph, personNode } from "../../lib/structuredData";
 
 const SOCIAL_ORDER = ["linkedin", "x", "instagram", "tiktok"];
 
@@ -38,6 +40,7 @@ export default function Page({ searchParams }) {
       id="content"
       className="relative min-h-screen overflow-x-hidden bg-[radial-gradient(circle_at_center,_#1A1A1A_0%,_#232323_52%,_#2C2C2C_100%)] pb-28 pt-32 md:pb-32"
     >
+      <JsonLd data={jsonLdGraph(personNode)} />
       <div className="noise-layer opacity-[0.06]" aria-hidden />
       <div className="relative mx-auto max-w-[1140px] px-5 text-center md:px-8">
         <div className="pointer-events-none absolute left-1/2 top-4 h-44 w-44 -translate-x-1/2 rounded-full bg-brand-red/18 blur-3xl md:h-56 md:w-56" aria-hidden />

@@ -5,8 +5,9 @@
 
 export const hold = {
   seo: {
-    title: "HOLD — Amas Tenumah",
-    description: "The suffering economy of customer service — the book.",
+    title: "HOLD: The Suffering Economy of Customer Service | Amas Tenumah",
+    description:
+      "HOLD by Amas Tenumah names the design choices that make customers and employees suffer, and what to do instead.",
   },
 
   headline: "HOLD",

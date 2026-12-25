@@ -70,7 +70,12 @@ export default function Footer() {
             </ul>
           </div>
         </div>
-        <div className="mt-10 border-t border-white/10 pt-6">
+        <div className="mt-14 border-t border-white/10 pt-8">
+          <p className="mx-auto max-w-2xl text-center font-body text-[15px] leading-relaxed text-brand-light/70">
+            {site.footer.bio}
+          </p>
+        </div>
+        <div className="mt-8 border-t border-white/10 pt-6">
           <p className="text-center font-ui text-sm text-brand-light/70">{site.footer.copyright}</p>
         </div>
       </div>

@@ -1,3 +1,6 @@
+import JsonLd from "../../components/JsonLd";
+import { jsonLdGraph, personNode } from "../../lib/structuredData";
+
 export const metadata = {
   title: "The Friction Audit — Amas Tenumah",
   description:
@@ -16,6 +19,7 @@ export const metadata = {
 export default function AuditPage() {
   return (
     <main style={{ background: '#fff', color: '#111111', fontFamily: "'Crimson Text', Georgia, serif", fontSize: '20px', lineHeight: '1.55' }}>
+      <JsonLd data={jsonLdGraph(personNode)} />
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Courier+Prime:wght@400;700&display=swap');
         .audit-wrap { max-width: 880px; margin: 0 auto; padding: 0 28px; }

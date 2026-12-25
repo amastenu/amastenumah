@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Reveal from "../../components/Reveal";
 import { hold } from "../../content/hold";
+import JsonLd from "../../components/JsonLd";
+import { jsonLdGraph, personNode, holdBookNode } from "../../lib/structuredData";
 
 export const metadata = {
   title: hold.seo.title,
@@ -23,6 +25,7 @@ export default function Page() {
       id="content"
       className="relative min-h-screen overflow-visible bg-[radial-gradient(circle_at_50%_16%,_#2A2A2A_0%,_#1F1F1F_42%,_#1A1A1A_100%)] pb-28 pt-32"
     >
+      <JsonLd data={jsonLdGraph(personNode, holdBookNode)} />
       <div className="noise-layer opacity-[0.05]" aria-hidden />
       <div className="mx-auto max-w-[1140px] px-5 text-center md:px-8">
         <div className="pointer-events-none absolute left-1/2 top-8 h-44 w-44 -translate-x-1/2 rounded-full bg-brand-red/18 blur-3xl md:h-56 md:w-56" aria-hidden />

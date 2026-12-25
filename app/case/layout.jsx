@@ -1,3 +1,6 @@
+import JsonLd from "../../components/JsonLd";
+import { jsonLdGraph, personNode } from "../../lib/structuredData";
+
 export const metadata = {
   title: "State Your Case — Amas Tenumah",
   description:
@@ -14,5 +17,10 @@ export const metadata = {
 };
 
 export default function CaseLayout({ children }) {
-  return children;
+  return (
+    <>
+      <JsonLd data={jsonLdGraph(personNode)} />
+      {children}
+    </>
+  );
 }

@@ -6,8 +6,9 @@
 
 export const talk = {
   seo: {
-    title: "Let's Talk — Amas Tenumah",
-    description: "Reach out about keynotes, media, and programs.",
+    title: "Book Amas Tenumah | Customer Service Keynote Speaker",
+    description:
+      "Book Amas Tenumah for your conference, association or corporate event. Typical response within 24-48 hours.",
   },
 
   headline: "Let's Talk",

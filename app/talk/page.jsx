@@ -3,6 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import Reveal from "../../components/Reveal";
 import { talk } from "../../content/talk";
+import JsonLd from "../../components/JsonLd";
+import { jsonLdGraph, personNode } from "../../lib/structuredData";
 
 export const metadata = {
   title: talk.seo.title,
@@ -20,6 +22,7 @@ export const metadata = {
 export default function Page() {
   return (
     <main id="content" className="relative min-h-screen bg-gradient-to-b from-brand-dark via-brand-charcoal to-black pb-24 pt-28">
+      <JsonLd data={jsonLdGraph(personNode)} />
       <div className="noise-layer opacity-[0.05]" aria-hidden />
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_12%,rgba(211,47,47,0.14),transparent_55%)]" aria-hidden />
       <div className="mx-auto max-w-[560px] px-5 md:px-8">

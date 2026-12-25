@@ -5,8 +5,9 @@
 
 export const work = {
   seo: {
-    title: "The Work — Amas Tenumah",
-    description: "Keynotes, media, and video library.",
+    title: "Keynotes, Media & Videos | Amas Tenumah",
+    description:
+      "Watch Amas Tenumah's keynotes and media appearances on CBC Marketplace, NPR and NBC News about why customer service is designed to frustrate you.",
   },
 
   headline: "The Work",
