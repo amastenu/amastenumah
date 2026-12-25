@@ -13,6 +13,14 @@ const FILTER_IDS = Object.keys(work.filters);
 export const metadata = {
   title: work.seo.title,
   description: work.seo.description,
+  alternates: { canonical: "/work" },
+  openGraph: {
+    title: work.seo.title,
+    description: work.seo.description,
+    images: ["/og-image.jpg"],
+    url: "/work",
+    type: "website",
+  },
 };
 
 function filterVideos(category) {

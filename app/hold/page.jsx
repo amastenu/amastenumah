@@ -5,6 +5,14 @@ import { hold } from "../../content/hold";
 export const metadata = {
   title: hold.seo.title,
   description: hold.seo.description,
+  alternates: { canonical: "/hold" },
+  openGraph: {
+    title: hold.seo.title,
+    description: hold.seo.description,
+    images: ["/og-image.jpg"],
+    url: "/hold",
+    type: "website",
+  },
 };
 
 export default function Page() {

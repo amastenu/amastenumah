@@ -28,7 +28,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata = {
-  metadataBase: new URL(site.metadata.openGraph.url),
+  metadataBase: new URL("https://www.amastenumah.com"),
   title: site.metadata.title,
   description: site.metadata.description,
   openGraph: site.metadata.openGraph,

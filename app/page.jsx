@@ -7,6 +7,18 @@ import SectionWrapper from "../components/SectionWrapper";
 import TestimonialCard from "../components/TestimonialCard";
 import VideoHero from "../components/VideoHero";
 import { home } from "../content/home";
+import { site } from "../content/global";
+
+export const metadata = {
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: site.metadata.openGraph.title,
+    description: site.metadata.openGraph.description,
+    images: site.metadata.openGraph.images,
+    url: "/",
+    type: "website",
+  },
+};
 
 const btnKeynote =
   "group inline-flex items-center justify-center gap-2.5 rounded-full bg-brand-red px-8 py-4 font-ui text-base font-semibold uppercase tracking-[0.08em] text-white shadow-cta-glow transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:scale-[1.02] hover:bg-brand-red-dark hover:shadow-[0_10px_30px_rgba(239,68,68,0.25)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red active:translate-y-0 active:scale-[0.98]";

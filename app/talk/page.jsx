@@ -7,6 +7,14 @@ import { talk } from "../../content/talk";
 export const metadata = {
   title: talk.seo.title,
   description: talk.seo.description,
+  alternates: { canonical: "/talk" },
+  openGraph: {
+    title: talk.seo.title,
+    description: talk.seo.description,
+    images: ["/og-image.jpg"],
+    url: "/talk",
+    type: "website",
+  },
 };
 
 export default function Page() {

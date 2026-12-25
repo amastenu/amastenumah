@@ -6,12 +6,13 @@ export const metadata = {
   title: "Customer Service Week 2026 — Book Amas Tenumah",
   description:
     "Oct 5–9, 2026. Book keynote speaker Amas Tenumah, author of HOLD, for your Customer Service Week. In-person, live-virtual, and full CSW packages.",
+  alternates: { canonical: "/csw" },
   openGraph: {
     title: "Customer Service Week 2026 — Book Amas Tenumah",
     description:
       "Oct 5–9, 2026. Book keynote speaker Amas Tenumah, author of HOLD, for your Customer Service Week. In-person, live-virtual, and full CSW packages.",
     images: ["/og-image.jpg"],
-    url: "https://amastenumah.com/csw",
+    url: "/csw",
     type: "website",
   },
   twitter: {

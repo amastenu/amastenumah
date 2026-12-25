@@ -43,7 +43,7 @@ export const site = {
       title: "Amas Tenumah",
       description: "Customer service isn't broken. It's working exactly as designed.",
       images: ["/og-image.jpg"],
-      url: "https://amastenumah.com",
+      url: "https://www.amastenumah.com",
     },
     twitter: {
       card: "summary_large_image",

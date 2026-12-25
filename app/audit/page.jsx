@@ -1,3 +1,18 @@
+export const metadata = {
+  title: "The Friction Audit — Amas Tenumah",
+  description:
+    "A diagnostic for companies who suspect their customer experience is rotting from the inside — and want to know exactly where, exactly how bad, and exactly what to do.",
+  alternates: { canonical: "/audit" },
+  openGraph: {
+    title: "The Friction Audit — Amas Tenumah",
+    description:
+      "A diagnostic for companies who suspect their customer experience is rotting from the inside — and want to know exactly where, exactly how bad, and exactly what to do.",
+    images: ["/og-image.jpg"],
+    url: "/audit",
+    type: "website",
+  },
+};
+
 export default function AuditPage() {
   return (
     <main style={{ background: '#fff', color: '#111111', fontFamily: "'Crimson Text', Georgia, serif", fontSize: '20px', lineHeight: '1.55' }}>
