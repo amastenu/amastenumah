@@ -65,4 +65,32 @@ export const hold = {
       "“After many years looking at customer service from the inside-out, Amas Tenumah takes the gloves off to help consumers understand how to play the game from the outside-in.”",
     attribution: "— Bob Furniss",
   },
+
+  otherBooksHeading: "Also by Amas Tenumah",
+  otherBooks: [
+    {
+      title: "The Joyful Stoic",
+      subtitle: "An Introduction to Stoicism & Journal",
+      coverImage: "/images/joyful-stoic-cover.webp",
+      coverAlt: "Cover of The Joyful Stoic by Amas Tenumah",
+      amazonUrl: "https://www.amazon.com/dp/0578221543",
+      isbn: "9780578221540",
+    },
+    {
+      title: "Waiting for Service",
+      subtitle: "An Insider's Account of Why Customer Service Is Broken and Tips to Avoid Bad Service",
+      coverImage: "/images/waiting-for-service-cover.webp",
+      coverAlt: "Cover of Waiting for Service by Amas Tenumah",
+      amazonUrl: "https://www.amazon.com/dp/0578256436",
+      isbn: "9780578256436",
+    },
+    {
+      title: "The Curated Experience",
+      subtitle: "Engineering Customer Service to Build Loyalty",
+      coverImage: "/images/curated-experience-cover.webp",
+      coverAlt: "Cover of The Curated Experience by Amas Tenumah",
+      amazonUrl: "https://www.amazon.com/dp/0692479740",
+      isbn: "9780692479742",
+    },
+  ],
 };

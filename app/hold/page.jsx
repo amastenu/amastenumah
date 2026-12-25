@@ -2,7 +2,7 @@ import Image from "next/image";
 import Reveal from "../../components/Reveal";
 import { hold } from "../../content/hold";
 import JsonLd from "../../components/JsonLd";
-import { jsonLdGraph, personNode, holdBookNode } from "../../lib/structuredData";
+import { jsonLdGraph, personNode, holdBookNode, otherBookNodes } from "../../lib/structuredData";
 
 export const metadata = {
   title: hold.seo.title,
@@ -25,7 +25,7 @@ export default function Page() {
       id="content"
       className="relative min-h-screen overflow-visible bg-[radial-gradient(circle_at_50%_16%,_#2A2A2A_0%,_#1F1F1F_42%,_#1A1A1A_100%)] pb-28 pt-32"
     >
-      <JsonLd data={jsonLdGraph(personNode, holdBookNode)} />
+      <JsonLd data={jsonLdGraph(personNode, holdBookNode, ...otherBookNodes)} />
       <div className="noise-layer opacity-[0.05]" aria-hidden />
       <div className="mx-auto max-w-[1140px] px-5 text-center md:px-8">
         <div className="pointer-events-none absolute left-1/2 top-8 h-44 w-44 -translate-x-1/2 rounded-full bg-brand-red/18 blur-3xl md:h-56 md:w-56" aria-hidden />
@@ -136,6 +136,45 @@ export default function Page() {
             </a>
           </div>
         </Reveal>
+      </div>
+
+      <div className="mx-auto mt-24 max-w-[1140px] px-5 md:mt-28 md:px-8">
+        <Reveal>
+          <h2 className="text-center font-display text-[clamp(1.6rem,3.2vw,2.3rem)] uppercase tracking-[0.12em] text-brand-light/90">
+            {hold.otherBooksHeading}
+          </h2>
+        </Reveal>
+        <div className="mx-auto mt-12 grid max-w-[920px] grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          {hold.otherBooks.map((book, i) => (
+            <Reveal key={book.title} delayMs={i * 100}>
+              <article className="group flex h-full flex-col items-center rounded-[14px] border border-white/[0.05] bg-gradient-to-br from-[#2a2a2a] via-[#1e1e1e] to-[#141414] p-6 text-center shadow-[0_16px_48px_-32px_rgba(0,0,0,0.9)] transition-all duration-300 ease-premium hover:-translate-y-1.5 hover:border-brand-red/30 hover:shadow-[0_20px_60px_-24px_rgba(255,59,59,0.15),0_24px_56px_-28px_rgba(0,0,0,0.92)]">
+                <div className="w-full max-w-[150px]">
+                  <Image
+                    src={book.coverImage}
+                    width={800}
+                    height={1200}
+                    alt={book.coverAlt}
+                    className="w-full rounded-md object-contain shadow-[0_18px_34px_-18px_rgba(0,0,0,0.8)] transition-transform duration-300 ease-premium group-hover:scale-[1.03]"
+                    sizes="150px"
+                    loading="lazy"
+                    unoptimized
+                    style={{ maxWidth: "100%" }}
+                  />
+                </div>
+                <h3 className="mt-5 font-ui text-base font-bold leading-snug text-white">{book.title}</h3>
+                <p className="mt-2 font-body text-[14px] leading-[1.6] text-brand-light/75">{book.subtitle}</p>
+                <a
+                  href={book.amazonUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-gradient-underline mt-5 inline-flex w-fit items-center gap-1.5 pb-0.5 font-ui text-sm font-bold text-brand-red transition-colors duration-300 ease-premium hover:text-white"
+                >
+                  View on Amazon
+                </a>
+              </article>
+            </Reveal>
+          ))}
+        </div>
       </div>
     </main>
   );
